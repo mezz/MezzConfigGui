@@ -28,8 +28,8 @@
   "mezz_config_gui.config.screen.apply.info": "保存待处理的更改并关闭配置界面。",
   "mezz_config_gui.config.screen.apply.worldRestart.info": "保存待处理的更改并关闭配置界面。更改将在退出并重新进入世界后生效。",
   "mezz_config_gui.config.screen.apply.gameRestart.info": "保存待处理的更改并关闭配置界面。更改将在重启游戏后生效。",
-  "mezz_config_gui.config.screen.update.onApply.info": "更改将在关闭配置界面时保存。",
-  "mezz_config_gui.config.screen.update.onApply.pending": "此更改将在关闭配置界面时保存。",
+  "mezz_config_gui.config.screen.update.onApply.info": "更改将在关闭此菜单时保存。",
+  "mezz_config_gui.config.screen.update.onApply.pending": "此更改将在关闭此菜单时保存。",
   "mezz_config_gui.config.screen.update.worldRestart.info": "修改此设置后，需要退出并重新进入世界才能生效。",
   "mezz_config_gui.config.screen.update.worldRestart.pending": "此更改将在退出并重新进入世界后生效。",
   "mezz_config_gui.config.screen.update.gameRestart.info": "修改此设置后，需要重启游戏才能生效。",
@@ -94,7 +94,7 @@
   "mezz_config_gui.config.server.access.opRequired": "此服务器允许管理员从客户端修改这些设置，但你没有编辑权限。",
   "mezz_config_gui.config.server.access.editable": "你可以编辑这些服务器设置。点击“应用”会将更改发送到服务器，对所有玩家生效。",
   "mezz_config_gui.config.server.access.unavailable": "当前无法编辑这些服务器设置。",
-  "mezz_config_gui.config.native.description.server": "由世界或服务器控制的设置。文件：%s",
+  "mezz_config_gui.config.native.description.server": "这些设置由世界或服务器控制，并会同步到已连接的客户端。文件：%s",
   "mezz_config_gui.config.native.description.startup": "游戏启动时加载的设置。修改后需要重启游戏。文件：%s",
   "mezz_config_gui.config.screen.title": "MezzConfig GUI 设置",
   "mezz_config_gui.config.appearance": "界面布局",
@@ -179,5 +179,11 @@
   "mezz_config_gui.config.advanced.discoveryLogging.warnings": "警告和错误",
   "mezz_config_gui.config.advanced.discoveryLogging.warnings.description": "正常记录加载过程中出现的警告和错误。",
   "mezz_config_gui.config.advanced.discoveryLogging.verbose": "详细",
-  "mezz_config_gui.config.advanced.discoveryLogging.verbose.description": "除警告和错误外，还记录配置界面和插件的数量，方便排查问题。"
+  "mezz_config_gui.config.advanced.discoveryLogging.verbose.description": "除警告和错误外，还记录配置界面和插件的数量，方便排查问题。",
+  "mezz_config_gui.quickMenu.fullConfig": "全部设置",
+  "mezz_config_gui.quickMenu.fullConfig.description": "保存更改并打开完整配置界面。",
+  "mezz_config_gui.quickMenu.edit": "自定义",
+  "mezz_config_gui.quickMenu.editing": "可在此菜单中添加、移除配置项或调整其顺序。",
+  "mezz_config_gui.quickMenu.done": "返回设置。所选配置项已保存。",
+  "mezz_config_gui.quickMenu.empty": "暂无配置项。点击“自定义”即可添加。"
 }
